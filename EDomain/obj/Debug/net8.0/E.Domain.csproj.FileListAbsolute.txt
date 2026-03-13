@@ -1,0 +1,16 @@
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.AssemblyInfoInputs.cache
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.AssemblyInfo.cs
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\bin\Debug\net8.0\E.Domain.deps.json
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\bin\Debug\net8.0\E.Domain.dll
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\bin\Debug\net8.0\E.Domain.pdb
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.csproj.AssemblyReference.cache
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.dll
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\refint\E.Domain.dll
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.pdb
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\ref\E.Domain.dll
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\bin\Debug\net8.0\Common.dll
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\bin\Debug\net8.0\Common.pdb
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.sourcelink.json
+C:\Users\Max\Desktop\CS\Lab3_2324802010287\EDomain\obj\Debug\net8.0\E.Domain.csproj.Up2Date
